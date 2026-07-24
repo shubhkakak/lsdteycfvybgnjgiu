@@ -5162,7 +5162,6 @@ def build_app():
     agent_reject_conv = ConversationHandler(
         entry_points=[CallbackQueryHandler(cb_agent_reject, pattern="^ag_reject_")],
         states={
-            AGENT_REJECT_REASON: [MessageHandler(filters.TEXT & ~filters.COMMAND, handle_agent_reject_reason)],
         },
         fallbacks=[
             CommandHandler("cancel", cancel_conv),
