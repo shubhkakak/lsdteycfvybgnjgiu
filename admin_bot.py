@@ -67,10 +67,11 @@ DIVIDER = "─" * 22
     AGENT_COMPLETION_SCREENSHOT,
     AGENT_PAYMENT_QR,
     ADMIN_PAYMENT_SCREENSHOT,
+    AGENT_REJECT_REASON,
     # ── Referral extras ───────────────────────────────────────────────────────
     REF_BOT_USERNAME_INPUT,
     MILESTONE_INPUT,
-) = range(45)
+) = range(46)
 
 
 # ── Auth ──────────────────────────────────────────────────────────────────────
